@@ -1,0 +1,77 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "docs", "docs", "{7856C170-2DBC-4F42-8D13-164325558015}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{6DD740D5-D3DE-40FE-A247-77CB10804FC7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{5893506B-769F-40AE-8587-3DBD87E03D0B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arent.HealthManagement.Domain", "Arent.HealthManagement.Domain\Arent.HealthManagement.Domain.csproj", "{12A1A67F-3E76-47B3-A627-16F36B5D77CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arent.HealthManagement.Application", "Arent.HealthManagement.Application\Arent.HealthManagement.Application.csproj", "{98F9937A-28D2-4DA5-B55B-32EC078CE518}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arent.HealthManagement.WebApi", "Arent.HealthManagement.WebApi\Arent.HealthManagement.WebApi.csproj", "{B5BF172C-EA10-4FF1-9E32-912AD2E8C49A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arent.HealthManagement.Infrastructure", "Arent.HealthManagement.Infrastructure\Arent.HealthManagement.Infrastructure.csproj", "{E3B30348-CB19-42FC-8F68-236D64767F1F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arent.HealthManagement.Domain.Tests", "Arent.HealthManagement.Domain.Tests\Arent.HealthManagement.Domain.Tests.csproj", "{E85B249E-CE9B-48A6-B5D9-56B90AC7E09D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arent.HealthManagement.Application.Tests", "Arent.HealthManagement.Application.Tests\Arent.HealthManagement.Application.Tests.csproj", "{9DEDD8CF-0DAB-435D-B65B-6B5C95DA341C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arent.HealthManagement.Infrastructure.Tests", "Arent.HealthManagement.Infrastructure.Tests\Arent.HealthManagement.Infrastructure.Tests.csproj", "{CE86806F-4645-4A7E-84A7-0A4B61D6E3F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Arent.HealthManagement.WebApi.Tests", "Arent.HealthManagement.WebApi.Tests\Arent.HealthManagement.WebApi.Tests.csproj", "{75DCF6BC-9799-4F69-9DA8-5C840E733DB1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{12A1A67F-3E76-47B3-A627-16F36B5D77CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12A1A67F-3E76-47B3-A627-16F36B5D77CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12A1A67F-3E76-47B3-A627-16F36B5D77CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12A1A67F-3E76-47B3-A627-16F36B5D77CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{98F9937A-28D2-4DA5-B55B-32EC078CE518}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98F9937A-28D2-4DA5-B55B-32EC078CE518}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98F9937A-28D2-4DA5-B55B-32EC078CE518}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98F9937A-28D2-4DA5-B55B-32EC078CE518}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5BF172C-EA10-4FF1-9E32-912AD2E8C49A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5BF172C-EA10-4FF1-9E32-912AD2E8C49A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5BF172C-EA10-4FF1-9E32-912AD2E8C49A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5BF172C-EA10-4FF1-9E32-912AD2E8C49A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E3B30348-CB19-42FC-8F68-236D64767F1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3B30348-CB19-42FC-8F68-236D64767F1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3B30348-CB19-42FC-8F68-236D64767F1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3B30348-CB19-42FC-8F68-236D64767F1F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E85B249E-CE9B-48A6-B5D9-56B90AC7E09D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E85B249E-CE9B-48A6-B5D9-56B90AC7E09D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E85B249E-CE9B-48A6-B5D9-56B90AC7E09D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E85B249E-CE9B-48A6-B5D9-56B90AC7E09D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9DEDD8CF-0DAB-435D-B65B-6B5C95DA341C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9DEDD8CF-0DAB-435D-B65B-6B5C95DA341C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9DEDD8CF-0DAB-435D-B65B-6B5C95DA341C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9DEDD8CF-0DAB-435D-B65B-6B5C95DA341C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CE86806F-4645-4A7E-84A7-0A4B61D6E3F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE86806F-4645-4A7E-84A7-0A4B61D6E3F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE86806F-4645-4A7E-84A7-0A4B61D6E3F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE86806F-4645-4A7E-84A7-0A4B61D6E3F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75DCF6BC-9799-4F69-9DA8-5C840E733DB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75DCF6BC-9799-4F69-9DA8-5C840E733DB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75DCF6BC-9799-4F69-9DA8-5C840E733DB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75DCF6BC-9799-4F69-9DA8-5C840E733DB1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{12A1A67F-3E76-47B3-A627-16F36B5D77CD} = {6DD740D5-D3DE-40FE-A247-77CB10804FC7}
+		{98F9937A-28D2-4DA5-B55B-32EC078CE518} = {6DD740D5-D3DE-40FE-A247-77CB10804FC7}
+		{B5BF172C-EA10-4FF1-9E32-912AD2E8C49A} = {6DD740D5-D3DE-40FE-A247-77CB10804FC7}
+		{E3B30348-CB19-42FC-8F68-236D64767F1F} = {6DD740D5-D3DE-40FE-A247-77CB10804FC7}
+		{E85B249E-CE9B-48A6-B5D9-56B90AC7E09D} = {5893506B-769F-40AE-8587-3DBD87E03D0B}
+		{9DEDD8CF-0DAB-435D-B65B-6B5C95DA341C} = {5893506B-769F-40AE-8587-3DBD87E03D0B}
+		{CE86806F-4645-4A7E-84A7-0A4B61D6E3F2} = {5893506B-769F-40AE-8587-3DBD87E03D0B}
+		{75DCF6BC-9799-4F69-9DA8-5C840E733DB1} = {5893506B-769F-40AE-8587-3DBD87E03D0B}
+	EndGlobalSection
+EndGlobal
